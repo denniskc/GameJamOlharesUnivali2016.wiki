@@ -17,31 +17,6 @@ O código inicial contempla a mecânica básica (movimentação, tiro e colisão
 
 Com a finalização do evento espera-se disponibilizar um jogo lúdico e ou didático, de forma open source para a comunidade.
 
+## [Dia 23/08/2016](https://github.com/denniskc/GameJamOlharesUnivali2016/wiki/Rascunho----24-08-2016)
 
-Personagens:
------
-
-Billy Joe e Bob Joe - As Mêcanicas (Healer) IRMÃS 
-Mundo: Steampunk
-Nave com cabine dupla onde fique claro que, na fase final, uma das irmãs mude de lado e vire inimiga.
-
-OBS.: uma das irmãs, no final do jogo, vai se aliar ao BOSS
-Referências: Mad Max; Dishonored; Twisted Metal.
-
-
-Cristopher Stain - O Tanker (Tanker :P)
-Mundo: Zendikar
-
-Referência: Zendikar; Pedras; Rochas; Algo pesado e resistente, mas não necessáriamente forte.
-
-
-João - O Humano (Dano por segundo)
-Mundo: Terra Futurística
-
-Referências: Star Wars; Nave do Anakin Skywalker; Podracer;
-
-
-Ghaargh - O Alien (Controle de grupo)
-Mundo: Um planeta vivo.
-
-Referências: Coisas orgânicas; Organismos vivos; Meleca preta/ verde; Atira coisas gosmentas; Coisas tipo esse cara aqui;
+## [Equipe](https://github.com/denniskc/GameJamOlharesUnivali2016/wiki/Equipe)
